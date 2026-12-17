@@ -1,62 +1,345 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Contact | NIAM NIAM</title>
+
+    <meta name="description" content="Contactez le restaurant NIAM NIAM à Saint-Louis pour vos questions et réservations.">
+
     <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-<header>
-    <img src="../images/logo.jpg" alt="Logo"width="50">
-    <ul>
-        <li><a href="../index.html">Acceuil</a></li>
-        <li><a href="menu.html">menu</a></li>
-        <li><a href="a_propos.html">a_propos</a></li>
-        <li><a href="contact.html">contact</a></li>
-    </ul>
-</header>
-<Main>
-    <h1>Contact</h1>
-    <form>
-        <label for="nom">nom </label>
-        <input type="text">
 
-        <label for="telephone">telephone</label>
-        <input type="number">
+    <!-- HEADER -->
+    <header class="header">
 
-        <label for="mal">e-mail</label>
-        <input type="e-mail">
-    </form>
-        <button id="button_contact" type="submit">Envoyer</button>
-    <table>
-        <thead>
-            <tr>
-                <th>adresse</th>
-                 <th>adresse e-mail</th> 
-                 <th>numero</th> 
-                 <th>heure d'ouverture</th> 
-            </tr>
-           
-        </thead>
-        <tbody>
-            <tr>
-                <th>Saint-Louis / senegal</th>
-                 <th>77 000 00 00</th>
-                    <th>niamniam@gmail.com</th> 
-                    <th>15h - 00h
-            </tr>
-           
-        </tbody>
-    </table>
+        <a href="../index.html" class="logo">
+            <img src="../images/logo.jpg" alt="Logo NIAM NIAM">
+            <span>NIAM <strong>NIAM</strong></span>
+        </a>
 
-</Main>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="a_propos.html">À propos</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="menu.html" class="header-btn">
+            Découvrir le menu
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- BANNIERE CONTACT -->
+        <section class="contact-hero">
+
+            <span>NOUS SOMMES À VOTRE ÉCOUTE</span>
+
+            <h1>Contactez-<strong>nous</strong></h1>
+
+            <p>
+                Une question, une réservation ou une envie
+                de gourmandise ? Notre équipe est à votre
+                disposition.
+            </p>
+
+        </section>
+
+
+        <!-- SECTION CONTACT -->
+        <section class="contact-section">
+
+            <div class="contact-container">
+
+
+                <!-- FORMULAIRE -->
+                <div class="contact-form-box">
+
+                    <div class="contact-title">
+
+                        <span>ÉCRIVEZ-NOUS</span>
+
+                        <h2>Envoyez-nous un message</h2>
+
+                        <p>
+                            Remplissez le formulaire ci-dessous.
+                            Nous serons ravis de vous répondre.
+                        </p>
+
+                    </div>
+
+
+                    <form class="contact-form"
+                          action="#"
+                          method="post">
+
+                        <div class="form-group">
+
+                            <label for="nom">
+                                Votre nom complet
+                            </label>
+
+                            <input
+                                type="text"
+                                id="nom"
+                                name="nom"
+                                placeholder="Ex : Amadou Diop"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="telephone">
+                                Votre téléphone
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="telephone"
+                                name="telephone"
+                                placeholder="Ex : 77 000 00 00"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Votre adresse e-mail
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Ex : exemple@gmail.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="sujet">
+                                Sujet du message
+                            </label>
+
+                            <input
+                                type="text"
+                                id="sujet"
+                                name="sujet"
+                                placeholder="Ex : Demande de réservation"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Votre message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Écrivez votre message ici..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="contact-button">
+
+                            Envoyer le message →
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- INFORMATIONS -->
+                <div class="contact-info-box">
+
+                    <span class="info-subtitle">
+                        NOS COORDONNÉES
+                    </span>
+
+                    <h2>Restons en contact</h2>
+
+                    <p class="info-description">
+                        Retrouvez toutes les informations
+                        nécessaires pour nous contacter
+                        et venir découvrir NIAM NIAM.
+                    </p>
+
+
+                    <div class="info-item">
+
+                        <div class="info-icon">📍</div>
+
+                        <div>
+                            <h3>Notre adresse</h3>
+                            <p>Saint-Louis, Sénégal</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <div class="info-icon">📞</div>
+
+                        <div>
+                            <h3>Téléphone</h3>
+                            <a href="tel:+221770000000">
+                                77 000 00 00
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <div class="info-icon">✉️</div>
+
+                        <div>
+                            <h3>Adresse e-mail</h3>
+                            <a href="mailto:niamniam@gmail.com">
+                                niamniam@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <div class="info-icon">🕒</div>
+
+                        <div>
+                            <h3>Horaires d'ouverture</h3>
+                            <p>15h00 – 00h00</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-social">
+
+                        <h3>Suivez-nous également</h3>
+
+                        <a href="https://www.instagram.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Instagram →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION INVITATION -->
+        <section class="contact-cta">
+
+            <h2>Nous avons hâte de vous accueillir !</h2>
+
+            <p>
+                Venez partager un moment gourmand
+                et convivial chez NIAM NIAM.
+            </p>
+
+            <a href="menu.html" class="btn-primary">
+                Découvrir nos plats →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <img src="../images/logo.jpg" alt="Logo NIAM NIAM">
+
+                <h3>NIAM NIAM</h3>
+
+                <p>Le plaisir de bien manger !</p>
+
+            </div>
+
+
+            <div class="footer-info">
+
+                <h3>Contact</h3>
+
+                <p>📍 Saint-Louis</p>
+
+                <p>📞 77 000 00 00</p>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Suivez-nous</h3>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © 2026 NIAM NIAM.
+                Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+<script src="../js/script.js"></script>
 </body>
-<footer>
-    <img src="../images/logo.jpg" alt=""width="50">
-    <span>Saint-Louis</span>
-    <span>77 000 00 00</span>
-    <a href="https://www.instagram.com/">instagram</a>
-    copyright@2026
-</footer>
 </html>

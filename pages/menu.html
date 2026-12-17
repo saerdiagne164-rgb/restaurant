@@ -1,114 +1,405 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<link rel="stylesheet" href="../css/style.css">
+
+    <title>Notre Menu | NIAM NIAM</title>
+
+    <meta name="description" content="Découvrez les spécialités de NIAM NIAM : Thiéboudiène, Yassa, Mafé, burger, pizza et desserts.">
+
+    <link rel="stylesheet" href="../css/style.css">
 </head>
+
 <body>
-<header>
-    <img src="../images/logo.jpg" alt="Logo"width="50">
-    <ul> 
-        <li><a href="../index.html">Acceuil</a></li>
-        <li><a href="menu.html">menu</a></li>
-        <li><a href="a_propos.html">a_propos</a></li>
-        <li><a href="contact.html">contact</a></li>
-    </ul>
-</header>
-<main>
-    <h1>Menu</h1>
-<section class="section_thieb">
 
-        <img src="../images/THIB.jpg" alt="thieboudieune"width="200">
-        <div>
-               <h4 class="thiep_h4">thieboudieune</h4>
-                <p class="thiep_para">Le Thiéboudiène, un trésor de la gastronomie sénégalaise !
-                   Découvrez notre délicieux Thiéboudiène, un plat traditionnel sénégalais préparé avec du riz savoureux, du poisson frais, des légumes soigneusement sélectionnés et une sauce riche en épices. Cuisiné avec passion et savoir-faire, il vous offre une explosion de saveurs authentiques qui éveillent les papilles. Un véritable plaisir à partager en famille ou entre amis !
-                    « Le goût authentique du Sénégal dans chaque bouchée ! »</p> 
-                <h6>1000 fcfa</h6>
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img src="../images/logo.jpg" alt="Logo NIAM NIAM">
+            <span>NIAM <strong>NIAM</strong></span>
+        </a>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="a_propos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="contact.html" class="header-btn">
+            Commander
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- BANNIERE MENU -->
+        <section class="menu-hero">
+
+            <div>
+                <span class="menu-subtitle">
+                    SAVEURS ET GOURMANDISE
+                </span>
+
+                <h1>Découvrez notre <span>Menu</span></h1>
+
+                <p>
+                    Des recettes savoureuses, des ingrédients
+                    de qualité et beaucoup de passion.
+                    Découvrez les spécialités de NIAM NIAM.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- PRESENTATION DU MENU -->
+        <section class="menu-section">
+
+            <div class="menu-heading">
+
+                <span>NOTRE SÉLECTION</span>
+
+                <h2>Nos spécialités</h2>
+
+                <p>
+                    Retrouvez nos délicieux plats préparés
+                    avec soin pour vous offrir une expérience
+                    culinaire inoubliable.
+                </p>
+
+            </div>
+
+
+            <!-- GRILLE DES PLATS -->
+            <div class="menu-grid">
+
+
+                <!-- THIEBOUDIENNE -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img src="../images/THIB.jpg"
+                             alt="Thiéboudiène sénégalais">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            SPÉCIALITÉ SÉNÉGALAISE
+                        </span>
+
+                        <h3>Thiéboudiène</h3>
+
+                        <p>
+                            Un délicieux plat traditionnel
+                            composé de riz savoureux, de poisson
+                            frais, de légumes et d'une sauce
+                            riche en épices.
+                        </p>
+
+                        <div class="menu-card-bottom">
+
+                            <strong class="menu-price">
+                                1 000 FCFA
+                            </strong>
+
+                            <a href="contact.html" class="order-btn">
+                                Commander →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- YASSA -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img src="../images/YASSA.jpg"
+                             alt="Yassa au poulet">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            SPÉCIALITÉ SÉNÉGALAISE
+                        </span>
+
+                        <h3>Yassa Poulet</h3>
+
+                        <p>
+                            Du poulet tendre et mariné,
+                            accompagné d'oignons fondants,
+                            de citron frais et d'un riz
+                            délicieusement parfumé.
+                        </p>
+
+                        <div class="menu-card-bottom">
+
+                            <strong class="menu-price">
+                                2 000 FCFA
+                            </strong>
+
+                            <a href="contact.html" class="order-btn">
+                                Commander →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MAFE -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img src="../images/MAFÉ.jpg"
+                             alt="Mafé traditionnel">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            SPÉCIALITÉ AFRICAINE
+                        </span>
+
+                        <h3>Mafé</h3>
+
+                        <p>
+                            Une sauce onctueuse à base
+                            de pâte d'arachide, de viande
+                            tendre, de légumes frais et
+                            d'épices savoureuses.
+                        </p>
+
+                        <div class="menu-card-bottom">
+
+                            <strong class="menu-price">
+                                1 500 FCFA
+                            </strong>
+
+                            <a href="contact.html" class="order-btn">
+                                Commander →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HAMBURGER -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img src="../images/BURGER.jpg"
+                             alt="Hamburger gourmand">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            FAST-FOOD
+                        </span>
+
+                        <h3>Hamburger</h3>
+
+                        <p>
+                            Un pain moelleux, un steak savoureux,
+                            du fromage fondant, des légumes frais
+                            et une sauce gourmande, accompagné
+                            de frites croustillantes.
+                        </p>
+
+                        <div class="menu-card-bottom">
+
+                            <strong class="menu-price">
+                                3 000 FCFA
+                            </strong>
+
+                            <a href="contact.html" class="order-btn">
+                                Commander →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PIZZA -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img src="../images/PIZZA (1).jpg"
+                             alt="Pizza garnie">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            FAST-FOOD
+                        </span>
+
+                        <h3>Pizza</h3>
+
+                        <p>
+                            Une pâte généreuse et croustillante,
+                            une sauce tomate savoureuse,
+                            du fromage fondant et des ingrédients
+                            soigneusement sélectionnés.
+                        </p>
+
+                        <div class="menu-card-bottom">
+
+                            <strong class="menu-price">
+                                4 000 FCFA
+                            </strong>
+
+                            <a href="contact.html" class="order-btn">
+                                Commander →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DESSERT -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img src="../images/DESSERT.jpg"
+                             alt="Assortiment de desserts">
+                    </div>
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            DOUCEURS
+                        </span>
+
+                        <h3>Desserts</h3>
+
+                        <p>
+                            Terminez votre repas avec une
+                            sélection de douceurs gourmandes,
+                            préparées pour apporter une
+                            touche sucrée à votre journée.
+                        </p>
+
+                        <div class="menu-card-bottom">
+
+                            <strong class="menu-price">
+                                1 000 FCFA
+                            </strong>
+
+                            <a href="contact.html" class="order-btn">
+                                Commander →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION PROMOTIONNELLE -->
+        <section class="menu-cta">
+
+            <h2>Une envie de gourmandise ?</h2>
+
+            <p>
+                NIAM NIAM vous accueille pour partager
+                un délicieux moment autour de nos spécialités.
+            </p>
+
+            <a href="contact.html" class="btn-primary">
+                Contactez-nous →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <img src="../images/logo.jpg"
+                     alt="Logo NIAM NIAM">
+
+                <h3>NIAM NIAM</h3>
+
+                <p>Le plaisir de bien manger !</p>
+
+            </div>
+
+
+            <div class="footer-info">
+
+                <h3>Contact</h3>
+
+                <p>📍 Saint-Louis</p>
+
+                <p>📞 77 000 00 00</p>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Suivez-nous</h3>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+            </div>
+
         </div>
-    <div class="section_div">
-        <button id="button_menu" type="submit">Commander</button>
-    </div>
-</section>
-    
-<section class="section_thieb">
-    <img src="../images/YASSA.jpg" alt="Yassa poulet"width="200">
-    <div>
-            <h4 class="thiep_h4">yassa</h4>
-        <p class="thiep_para">Le Yassa, une explosion de saveurs sénégalaises !
-        Savourez notre délicieux Yassa, un plat traditionnel préparé avec du poulet tendre et mariné, des oignons fondants, du citron frais et un mélange d'épices savoureuses. Accompagné d'un riz parfumé, notre Yassa vous offre un goût unique, légèrement acidulé et irrésistiblement gourmand. Une spécialité préparée avec amour pour vous faire voyager au cœur de la cuisine sénégalaise !
-            « Un goût authentique, un plaisir inoubliable ! »</p>
-        <h6>2000 fcfa</h6>
-    </div>
-    <div class="section_div">
-    <button  id="button_menu" type="submit">Commander</button>
-    </div>
-</section>
 
-<section class="section_thieb">
-    <img src="../images/MAFÉ.jpg" alt="Mafé"width="200">
-    <div>
-            <h4 class="thiep_h4">mafe</h4>
-        <p class="thiep_para">Le Mafé, un délice aux saveurs africaines !
-        Découvrez notre savoureux Mafé, un plat traditionnel préparé avec une délicieuse sauce onctueuse à base de pâte d'arachide, de viande tendre, de légumes frais et d'un mélange d'épices soigneusement sélectionnées. Accompagné d'un riz bien parfumé, le Mafé vous offre une expérience gourmande, riche en saveurs et pleine d'authenticité.
-            « Le plaisir d'un bon plat, la richesse de nos traditions ! »</p>
-        <h6>1500 fcfa<h6>
-    </div>
-<div class="section_div">
-    <button id="button_menu" type="submit">Commander</button>
-</div>
-</section>
 
-<section class="section_thieb">
-    <img src="../images/BURGER.jpg" alt="Hamburger"width="200">
-    <div>
-        <h4 class="thiep_h4">hamburger</h4>
-        <p class="thiep_para">Le Hamburger, un plaisir gourmand à chaque bouchée !
-        Découvrez notre délicieux hamburger préparé avec un pain moelleux, un steak savoureux, du fromage fondant, de la salade fraîche, des tomates et une sauce spécialement préparée pour régaler vos papilles. Accompagné de frites croustillantes, il est le choix idéal pour un repas gourmand et plein de plaisir.
-            « Une bouchée de bonheur, un goût inoubliable ! »</p>
-        <h6>3000fcfa</h6>
-    </div> 
-<div class="section_div">
-    <button  id="button_menu"type="submit">Commander</button>
-</div>
-</section>
+        <div class="copyright">
 
-<section class="section_thieb">
-    <img src="../images/PIZZA (1).jpg" alt="Pizza"width="200">
-    <div>
-        <h4 class="thiep_h4">pizza</h4>
-        <p class="thiep_para">La Pizza, un plaisir irrésistible à partager !
-        Découvrez notre délicieuse pizza préparée avec une pâte fraîche et croustillante, une sauce tomate savoureuse, du fromage fondant et des ingrédients soigneusement sélectionnés. Garnie de délicieuses saveurs et cuite à la perfection, elle vous promet un moment de gourmandise à chaque bouchée.
-             « Une pâte généreuse, des saveurs irrésistibles ! »</p>
-        <h6>4000 fcfa</h6>
-    </div>
-<div class="section_div">
-    <button id="button_menu" type="submit">Commander</button>
-</div>
-</section>
+            <p>
+                © 2026 NIAM NIAM.
+                Tous droits réservés.
+            </p>
 
-<section class="section_thieb">
- <img src="../images/DESSERT.jpg" alt="Dessert"width="200">
-    <div>
-       <h4 class="thiep_h4">dessert</h4>
-        <p class="thiep_para">Les Desserts, une touche de douceur pour finir en beauté !
-        Terminez votre repas avec nos délicieux desserts préparés avec soin pour satisfaire toutes vos envies sucrées. Entre gourmandise, fraîcheur et douceur, profitez d'un assortiment de saveurs irrésistibles qui apportent une note sucrée et délicate à chaque instant.
-             « Une douceur à chaque bouchée, un bonheur à chaque instant ! »</p>   
-        <h6>1000 fcfa</h6>
-    </div>
-<div class="section_div">
-    <button  id="button_menu" type="submit">Commander</button>
-</div>
-</section>
-</main>
+        </div>
+
+    </footer>
+<script src="../js/script.js"></script>
 </body>
-<footer>
-    <img src="../images/logo.jpg" alt=""width="50">
-    <span>Saint-Louis</span>
-    <span>77 000 00 00</span>
-    <a href="https://www.instagram.com/">instagram</a>
-    copyright@2026
-</footer>
 </html>
