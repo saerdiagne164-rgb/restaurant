@@ -1,0 +1,147 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+/* header */
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: brown;
+    height: 80px;
+    align-items: center;
+    padding-left:10px;
+    padding-right:10px;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(1, 1, 2);
+}
+/* acceuil */
+h1{
+    text-align: center;
+    color: rgb(50, 13, 143);
+}
+h2{
+    text-align: center;
+    color: rgb(50, 13, 143);
+    padding-top: 10px;
+    
+}
+ section img{
+    display: block;
+    margin-inline: auto;
+    padding-bottom: 10px;
+}
+#slogan{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.acceuil_button{
+    background-color: rgb(50, 13, 143);
+    color: aliceblue;
+    display: block;
+    margin-inline: auto;
+    margin-bottom: 15px;
+    height: 40px;
+}
+.acceuil_p{
+    text-align: justify;
+    margin-left: 90px;
+    margin-right: 90px;
+}
+
+footer{
+     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    background-color: brown;
+    height: 80px;
+    align-items: center;
+}
+/* menu */
+.section_thieb{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    
+
+}
+.section_thieb{
+    text-align: center;
+}
+.thiep_h4{
+    text-transform: uppercase;
+    color:  rgb(50, 13, 143);
+    padding-top: 20px;
+}
+.thiep_para{
+    text-align: justify;
+    padding-top: 15px;
+
+}
+h6{
+    font-style:bold;
+    font-size: larger;
+   margin-top: 20px;
+}
+h3{
+    text-align: center;
+    color: rgb(28, 5, 164);
+
+#button_menu{
+    width: 80px;
+    background-color: rgb(50, 13, 143) ;
+   
+}
+.section_div{
+    display: flex;
+    align-items: center; 
+} 
+    /* a propos */
+    
+}
+.class_a_propos{
+    display: flex;
+    flex-direction:column;
+    text-align: justify;
+    padding: 10px ;
+    margin: 15px;
+    border: 1px solid black;
+
+}
+
+ /* contact */
+ table{
+  border: 1px solid black;
+  margin: 20px;
+  background-color:rgb(50, 13, 143);
+  color: aliceblue;
+ }
+ form{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+ }
+ label{
+    color: rgb(50, 13, 143);
+ }
+ #button_contact{
+   background-color: rgb(50, 13, 143);
+    color: aliceblue;
+    margin: 15px;
+    height: 40px;
+    
+ }
